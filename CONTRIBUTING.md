@@ -6,7 +6,7 @@ Make sure you go through the following before starting to work on any issue or s
 
 ## Aim
 
-This repo is created to contain various sample apps demonstrating the integration of **Firebase** with **Flutter**. The final goal is to create something like the [Flutter Gallery](https://github.com/flutter/gallery) app, but for Firebase. So, the final version would also have the ability to display code snippets for each of the Firebase services showcased inside the project.
+This repo is created to contain various sample apps demonstrating the integration of **Firebase** with **Flutter**. The final goal is to create something like the [Flutter Gallery](https://github.com/useratnns/gallery) app, but for Firebase. So, the final version would also have the ability to display code snippets for each of the Firebase services showcased inside the project.
 
 > **NOTE:** For now, we are trying to get all the implementation of Firebase services in. Once it's done, work on code previews and adaptive screen sizes will be started.
 
@@ -37,7 +37,7 @@ Follow these steps:
 
 ## Helping to solve issues
 
-Go to the [**Issues**](https://github.com/sbis04/flutterfire-samples/issues) section of this project, please read carefully through the description of the issue, that you want to work on solving, to understand what solution does it need exactly.
+Go to the [**Issues**](https://github.com/useratnns/flutterfire-samples/issues) section of this project, please read carefully through the description of the issue, that you want to work on solving, to understand what solution does it need exactly.
 
 * After you cloned the project, create a new branch with a suitable name (like `firebase-data-storage`):
 

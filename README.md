@@ -1,6 +1,6 @@
 ![](screenshots/flutterfire-samples-repo-cover.png)
 
-This repo is created to contain various sample apps demonstrating the integration of **Firebase** with **Flutter**. The final goal is to create something like the [Flutter Gallery](https://github.com/flutter/gallery) app, but for Firebase.
+This repo is created to contain various sample apps demonstrating the integration of **Firebase** with **Flutter**. The final goal is to create something like the [Flutter Gallery](https://github.com/useratnns/gallery) app, but for Firebase.
 
 > **NOTE:** This entire repo uses the latest **Flutter 3.3.4 stable** release, with **null safety** enabled, for creating the sample apps.
 
@@ -10,9 +10,9 @@ If you like the content of this repository, please don't forget to :star: this.
 
 Currently the repo contains:
 
-* [Firebase Authentication (email & password)](https://github.com/sbis04/flutterfire-samples/tree/email-password)
-* [Firebase Authentication (using Google Sign-In)](https://github.com/sbis04/flutterfire-samples/tree/google-sign-in)
-* [Cloud Firestore database (CRUD operations)](https://github.com/sbis04/flutterfire-samples/tree/crud-firestore)
+* [Firebase Authentication (email & password)](https://github.com/useratnns/flutterfire-samples/tree/email-password)
+* [Firebase Authentication (using Google Sign-In)](https://github.com/useratnns/flutterfire-samples/tree/google-sign-in)
+* [Cloud Firestore database (CRUD operations)](https://github.com/useratnns/flutterfire-samples/tree/crud-firestore)
 
 ## Contents
 
@@ -66,7 +66,7 @@ If you want to try out the this sample app, first you have to create and configu
 * Clone the project:
   
   ```bash
-  https://github.com/sbis04/flutterfire-samples.git
+  https://github.com/useratnns/flutterfire-samples.git
   ```
 
   > If you want to contribute to this project, instead of the above command -- **fork** this project and then **clone** using:
